@@ -9,7 +9,7 @@ import { tscPlugin }         from "@wroud/vite-plugin-tsc"
 import { viteSingleFile }    from "vite-plugin-singlefile"
 import { nodePolyfills }     from "vite-plugin-node-polyfills"
 
-const formats = process.env.VITE_BUILD_FORMATS ?? "esm"
+const formats = (process.env.VITE_BUILD_FORMATS ?? "esm").trim()
 
 export default Vite.defineConfig(({ command, mode }) => ({
     logLevel: "info",

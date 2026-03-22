@@ -12,7 +12,6 @@
         "email":                      "rse@engelschall.com",
         "url":                        "http://engelschall.com"
     },
-    "type":                           "module",
     "types":                          "./dst/mqtt-json-rpc.d.ts",
     "module":                         "./dst/mqtt-json-rpc.esm.js",
     "main":                           "./dst/mqtt-json-rpc.cjs.js",
@@ -56,6 +55,7 @@
     "scripts": {
         "prepublishOnly":             "npm start build",
         "start":                      "stx -v4 -c etc/stx.conf",
-        "test":                       "npm start test"
+        "test":                       "npm start test",
+        "prepare":                    "SET VITE_BUILD_FORMATS=es,cjs && vite --config etc/vite.mts build --mode production && SET VITE_BUILD_FORMATS=umd && vite --config etc/vite.mts build --mode production"
     }
 }
