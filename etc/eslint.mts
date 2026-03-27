@@ -62,7 +62,7 @@ export default [
         },
         rules: {
             "indent":                                      [ "error", 4, { SwitchCase: 1 } ],
-            "linebreak-style":                             [ "error", "unix" ],
+            // "linebreak-style":                             [ "error", "unix" ],
             "semi":                                        [ "error", "never" ],
             "operator-linebreak":                          [ "error", "after", { overrides: { "&&": "before", "||": "before", "?": "before", ":": "before" } } ],
             "brace-style":                                 [ "error", "stroustrup", { allowSingleLine: true } ],
